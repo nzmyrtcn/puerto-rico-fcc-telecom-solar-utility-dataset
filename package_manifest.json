@@ -32,5 +32,8 @@
     "pr_infrastructure_schema_v1.json"
   ],
   "voice_linter_status": "PASS",
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "lemonsqueezy_product_id": "1537095",
+  "lemonsqueezy_checkout_url": "https://nazim-data-ops.lemonsqueezy.com/checkout/buy/4c1dd777-a90f-4d75-ab92-b00a68da8f6d",
+  "github_repo_url": "https://github.com/nzmyrtcn/puerto-rico-fcc-telecom-solar-utility-dataset"
 }

@@ -40,4 +40,4 @@ The full commercial release (`puerto-rico-infrastructure-telecom-solar-pack-v1.z
 - Combined JSON export (`pr_infrastructure_full_v1.json`) plus `pr_infrastructure_schema_v1.json`.
 - Standalone HTML executive report (`PR_Infrastructure_Utility_Report.html`) and high-res PNG visuals.
 
-Storefront: https://nazim-data-ops.lemonsqueezy.com
+Checkout: https://nazim-data-ops.lemonsqueezy.com/checkout/buy/4c1dd777-a90f-4d75-ab92-b00a68da8f6d
