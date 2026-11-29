@@ -1,0 +1,84 @@
+{
+  "pr_installers_directory": [
+    {
+      "Installer ID": "PR-INST-001",
+      "Company Name": "Maximo Solar Industries (Maximo Energy)",
+      "System Category": "Solar PV + BESS + Microgrids",
+      "HQ / West PR Branch Address": "Aguadilla, PR - Carr 459 Km 2.5, Bo. Corrales, Esteves 1 (00603)",
+      "Phone": "787-891-8080",
+      "Certifications": "OGPe Renewable Contractor, CNE/PPPE Certified, Perito Electricista Staff, NABCEP",
+      "Hardware Specialties": "Tesla Powerwall 3, Enphase IQ8 Microinverters, Qcells / REC Hurricane-Rated Panels",
+      "Service Radius": "Island-wide (78 Municipalities) - Main West Hub in Aguadilla/Mayaguez",
+      "Financing Packages": "Oriental Bank Solar Loan, Banco Popular, Local Cooperativas, Direct Cash",
+      "Consumer Audit / Red-Flag Logs (DACO & NEPR)": "Moderate DACO volume relative to install base; verify LUMA Medicion Neta supplemental study timelines on loads >25 kW.",
+      "Est. Turnkey Base Price": 16500
+    },
+    {
+      "Installer ID": "PR-INST-002",
+      "Company Name": "Universal Solar Products (Cisternas Universal)",
+      "System Category": "Stainless Steel Cisterns + Solar Water/PV",
+      "HQ / West PR Branch Address": "Mayaguez, PR - #9 Sur Calle San Juan, Dulces Labios Ofic. 203 (00680)",
+      "Phone": "787-596-3495",
+      "Certifications": "OGPe Certified, Master Plumber (Plomero Licenciado) Integration, UL Listed Tanks",
+      "Hardware Specialties": "316/304 Stainless Steel Cisterns (450G, 600G, 780G, 1200G), Pentair Myers Jet Pumps, Pressure Tanks",
+      "Service Radius": "Island-wide (Branches in Mayaguez, San Juan, Bayamon, Ponce)",
+      "Financing Packages": "In-House Payment Plans, Cooperativas, Synchrony, Cash / Card",
+      "Consumer Audit / Red-Flag Logs (DACO & NEPR)": "Low DACO dispute rate on 316 stainless tanks; check structural roof slab load before mounting 600G+ gravity tanks.",
+      "Est. Turnkey Base Price": 2450
+    }
+  ],
+  "pr_fcc_asr_telecom_towers": [
+    {
+      "Tower ID": "ASR-1205944",
+      "FCC File / Callsign": "A0635700 / L00249522",
+      "Municipality & Site Address": "Cabo Rojo, PR - Bo. Pedernales, Carr 308 Km 0.6 Int",
+      "Carrier Host": "Crown Castle PR LLC",
+      "Tower Type": "Monopole / Self-Support (MTOWER)",
+      "Height (m)": 60.9,
+      "GPS Coordinates": "18.070400, -67.156900",
+      "Latitude": 18.0704,
+      "Longitude": -67.1569,
+      "Structural Rating & FAA Study": "TIA-222-G Compliant | FAA Study 2008-ASO-5505-OE (Cir. 70/7460-1K)",
+      "Inspection Dates / FCC Grant": "2009-05-07",
+      "Coverage Strength": "High - 5G NR / LTE Band 2/12/66 (Boqueron & Pedernales Coastal Corridor)"
+    },
+    {
+      "Tower ID": "ASR-1218405",
+      "FCC File / Callsign": "A0473401 / L00469063",
+      "Municipality & Site Address": "Cabo Rojo, PR - PWE 190 PR 311 Sabana Alta Sector",
+      "Carrier Host": "SBA Puerto Rico, Inc.",
+      "Tower Type": "Self-Supporting Lattice (LTOWER)",
+      "Height (m)": 57.9,
+      "GPS Coordinates": "18.122900, -67.146800",
+      "Latitude": 18.1229,
+      "Longitude": -67.1468,
+      "Structural Rating & FAA Study": "TIA-222-G Compliant | FAA Study 00-ASO-5356-OE (Active Registration)",
+      "Inspection Dates / FCC Grant": "2005-10-03",
+      "Coverage Strength": "High - Multi-Tenant Macro Cell (PR-100 & PR-311 Cabo Rojo North)"
+    }
+  ],
+  "pr_utility_playbooks": [
+    {
+      "Playbook ID": "PR-UTIL-001",
+      "Utility / Provider": "LUMA Energy",
+      "Service Type": "Residential Electric Service (New / Transfer)",
+      "Official Portal & Phone": "Mi LUMA (miluma.lumapr.com) | 1-844-888-5862",
+      "Step-by-Step Establishment Workflow": "1) Locate Meter Number & 10-digit Premise ID on property facade. 2) Register Mi LUMA profile or book Cita Previa at Mayaguez/Cabo Rojo regional center. 3) Upload ownership/lease docs + Perito Electrical Certification (if disconnected >12 mos). 4) Pay base residential deposit to trigger work order.",
+      "Required Documentation Checklist": "1) Gov Photo ID + SSN. 2) Escritura de Compraventa (Deed) or signed Lease + Owner Declaracion Jurada. 3) Certificacion de Instalacion Electrica (signed by Perito Electricista Colegiado). 4) OGPe Permiso de Uso (for new construction or commercial-to-residential change).",
+      "Deposit / Setup Fee": 150,
+      "Est. Activation (Days)": 3,
+      "Field Bottlenecks & Verification Notes": "If meter was removed or inactive >1 yr, LUMA mandates a fresh Perito Electricista certification via OGPe Single Business Portal before energizing."
+    },
+    {
+      "Playbook ID": "PR-UTIL-002",
+      "Utility / Provider": "LUMA Energy (NEM)",
+      "Service Type": "Solar Net Metering (Medicion Neta)",
+      "Official Portal & Phone": "LUMA Conexiones Portal | 1-844-888-5862",
+      "Step-by-Step Establishment Workflow": "1) Installer submits OGPe Renewable Endorsement + IEEE 1547 inverter specs. 2) LUMA performs Expedited Screening (<25 kW residential). 3) Perito files final Electrical Certification & bidirectional meter check. 4) LUMA activates NEM tariff credit on monthly bill.",
+      "Required Documentation Checklist": "1) Active Mi LUMA Account in owner name. 2) Single-Line Diagram signed by Ingeniero Electricista (CIAPR) or Perito. 3) OGPe Green Energy Certification. 4) UL 1741 / IEEE 1547 Inverter & Battery Spec Sheets.",
+      "Deposit / Setup Fee": 125,
+      "Est. Activation (Days)": 21,
+      "Field Bottlenecks & Verification Notes": "Under Act 17-2019, systems <25 kW qualify for fast-track interconnection, but billing credit reflection often lags 1-2 billing cycles without audit follow-up."
+    }
+  ]
+}

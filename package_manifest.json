@@ -1,0 +1,36 @@
+{
+  "package_id": "puerto-rico-infrastructure-telecom-solar-pack-v1",
+  "asset_ref": "PRT-04 / ASSET-006",
+  "track_id": "TRK-03",
+  "channel": "LEMONSQUEEZY_MOR_TR_BANK",
+  "vertical_domain": "INFRASTRUCTURE_GIS_TELECOM_UTILITY",
+  "currency": "USD",
+  "price_usd": 89.0,
+  "mor_fee_rate": 0.075,
+  "mor_flat_fee_usd": 0.5,
+  "net_payout_usd": 81.825,
+  "payout_threshold_usd": 50.0,
+  "record_counts": {
+    "installers": 6,
+    "fcc_asr_towers": 8,
+    "utility_playbooks": 6,
+    "total": 20
+  },
+  "zip_filename": "puerto-rico-infrastructure-telecom-solar-pack-v1.zip",
+  "zip_bytes": 507900,
+  "zip_sha256": "ba28ea782bfd8dd5c1b28c0ad6855f9ccef3e2dec0b091e664c5627c506baf96",
+  "included_files": [
+    "PR_Infrastructure_Utility_Directory_v1.xlsx",
+    "PR_Infrastructure_Utility_Report.html",
+    "README.md",
+    "csv/pr_fcc_asr_telecom_towers.csv",
+    "csv/pr_installers_directory.csv",
+    "csv/pr_utility_playbooks.csv",
+    "json/pr_infrastructure_full_v1.json",
+    "media/PR_Infrastructure_Utility_Cover.png",
+    "media/PR_Infrastructure_Utility_Preview.png",
+    "pr_infrastructure_schema_v1.json"
+  ],
+  "voice_linter_status": "PASS",
+  "schema_version": "1.0.0"
+}

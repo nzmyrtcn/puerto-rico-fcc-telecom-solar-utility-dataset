@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "pr-infrastructure-telecom-solar-v1",
+  "tables": {
+    "pr_installers_directory": {
+      "sheet_name": "Table 1 - Installers Directory",
+      "record_count": 6,
+      "columns": [
+        "Installer ID",
+        "Company Name",
+        "System Category",
+        "HQ / West PR Branch Address",
+        "Phone",
+        "Certifications",
+        "Hardware Specialties",
+        "Service Radius",
+        "Financing Packages",
+        "Consumer Audit / Red-Flag Logs (DACO & NEPR)",
+        "Est. Turnkey Base Price"
+      ]
+    },
+    "pr_fcc_asr_telecom_towers": {
+      "sheet_name": "Table 2 - Telecom Mapping",
+      "record_count": 8,
+      "columns": [
+        "Tower ID",
+        "FCC File / Callsign",
+        "Municipality & Site Address",
+        "Carrier Host",
+        "Tower Type",
+        "Height (m)",
+        "GPS Coordinates",
+        "Latitude",
+        "Longitude",
+        "Structural Rating & FAA Study",
+        "Inspection Dates / FCC Grant",
+        "Coverage Strength"
+      ]
+    },
+    "pr_utility_playbooks": {
+      "sheet_name": "Table 3 - Utility Playbooks",
+      "record_count": 6,
+      "columns": [
+        "Playbook ID",
+        "Utility / Provider",
+        "Service Type",
+        "Official Portal & Phone",
+        "Step-by-Step Establishment Workflow",
+        "Required Documentation Checklist",
+        "Deposit / Setup Fee",
+        "Est. Activation (Days)",
+        "Field Bottlenecks & Verification Notes"
+      ]
+    }
+  }
+}
